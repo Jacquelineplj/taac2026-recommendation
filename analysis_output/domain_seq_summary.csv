@@ -1,0 +1,5 @@
+domain,n_cols,len_min,len_max,len_mean_avg,value_min,value_max,unique_total_avg,null_ratio_max
+domain_a,9,1,1888,704.61,-1,1772725487,38512,0.005
+domain_b,14,1,1952,577.69,-1,1772725642,47590,0.012
+domain_c,12,1,3894,450.33,-1,1772725680,81890,0.002
+domain_d,10,1,3951,1195.5,0,1772725620,19997,0.08

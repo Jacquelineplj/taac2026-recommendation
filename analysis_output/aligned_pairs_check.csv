@@ -1,0 +1,9 @@
+int_col,dense_col,checked,len_mismatch,aligned
+user_int_feats_62,user_dense_feats_62,930,0,True
+user_int_feats_63,user_dense_feats_63,930,0,True
+user_int_feats_64,user_dense_feats_64,930,0,True
+user_int_feats_65,user_dense_feats_65,920,0,True
+user_int_feats_66,user_dense_feats_66,914,0,True
+user_int_feats_89,user_dense_feats_89,945,0,True
+user_int_feats_90,user_dense_feats_90,909,0,True
+user_int_feats_91,user_dense_feats_91,550,0,True
