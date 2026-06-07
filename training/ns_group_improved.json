@@ -1,0 +1,24 @@
+{
+  "_purpose": "Improved NS groups based on column_dictionary.md semantic guesses. Values are fids, i.e. the numeric suffix in user_int_feats_{fid} / item_int_feats_{fid}.",
+  "_format": "Top-level keys: user_ns_groups and item_ns_groups. Keys beginning with '_' are notes ignored by train.py.",
+  "_usage": "Use with --ns_groups_json baseline/ns_group_improved.json. For compressed RankMixer comparison keep --user_ns_tokens 5 --item_ns_tokens 2; for fine-grained item tokens use --item_ns_tokens 6 and usually --num_queries 1 so full RankMixer keeps d_model=64 divisible by T=16. Group tokenizer directly gives 5 user groups and 6 item groups.",
+  "_note_user_dense": "All user dense features are still projected as the separate dense NS token by the model; they are not configured here.",
+  "_note_drop_user_int": "user_int_feats_89/90/91 are intentionally omitted because column_dictionary.md identifies them as constant templates for dense_89/90/91 rather than user-varying signals.",
+
+  "user_ns_groups": {
+    "U1_basic_profile": [1, 48, 49, 50, 51, 52, 82, 86],
+    "U2_geo_device_network": [3, 4, 55, 56, 57, 58, 59, 80],
+    "U3_interest_taxonomy": [15, 53, 54, 62, 63, 64, 65, 66],
+    "U4_sparse_persona_core": [92, 93, 94, 95, 97, 98, 104, 105, 106, 107],
+    "U5_sparse_persona_tail": [60, 96, 99, 100, 101, 102, 103, 108, 109, 89, 90, 91]
+  },
+
+  "item_ns_groups": {
+    "I1_placement_scene": [5],
+    "I2_business_taxonomy": [6, 7, 8, 12],
+    "I3_item_multitag": [11],
+    "I4_advertiser_identity": [16],
+    "I5_delivery_goal_billing": [9, 81],
+    "I6_creative_format_detail": [10, 13, 83, 84, 85]
+  }
+}
